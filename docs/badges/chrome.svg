@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="179" height="24" role="img" aria-label="Chrome Расширение">
+  <title>Chrome Расширение</title>
+  <rect width="85" height="24" fill="#222b36"/>
+  <rect x="85" width="94" height="24" fill="#305fc1"/>
+  <g transform="translate(7 4)"><circle cx="8" cy="8" r="7.5" fill="#fbbc04"/><path fill="#ea4335" d="M1.5 4.25a7.5 7.5 0 0 1 13 0H8L5 10z"/><path fill="#34a853" d="M1.5 4.25A7.5 7.5 0 0 0 8 15.5l3.25-5.62L5 10z"/><circle cx="8" cy="8" r="3.35" fill="#4285f4" stroke="white"/></g>
+  <g fill="#fff" font-family="Verdana, DejaVu Sans, sans-serif" font-size="12">
+    <text x="29" y="16">Chrome</text>
+    <text x="132" y="16" text-anchor="middle">Расширение</text>
+  </g>
+</svg>

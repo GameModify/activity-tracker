@@ -7,9 +7,9 @@
     <a href="https://github.com/GameModify/time-and-games">Открыть проект сайта</a>
   </p>
   <p>
-    <img alt="Windows x64" src="https://img.shields.io/badge/Windows-x64-0078d4?style=flat-square" />
-    <img alt="Google Chrome" src="https://img.shields.io/badge/Chrome-расширение-4285f4?style=flat-square" />
-    <img alt="Локальное хранение" src="https://img.shields.io/badge/данные-локально-8e77ff?style=flat-square" />
+    <a href="https://learn.microsoft.com/windows/"><img alt="Windows x64" src="docs/badges/windows.svg" /></a>
+    <a href="https://developer.chrome.com/docs/extensions/"><img alt="Chrome Расширение" src="docs/badges/chrome.svg" /></a>
+    <a href="https://www.sqlite.org/"><img alt="SQLite Локально" src="docs/badges/storage.svg" /></a>
   </p>
 </div>
 
